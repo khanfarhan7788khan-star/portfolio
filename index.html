@@ -1,159 +1,188 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<title>Mohd Farhan Khan | Portfolio</title>
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Personal portfolio of Mohd Farhan Khan">
-<link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Mohd Farhan Khan is a web developer and BCA student in Ayodhya, India, building responsive web apps with React, Next.js and TypeScript.">
+  <meta name="theme-color" content="#0b1112">
+  <meta property="og:title" content="Mohd Farhan Khan | Web Developer &amp; BCA Student">
+  <meta property="og:description" content="Responsive web apps, personal projects and contact information for Mohd Farhan Khan, based in Ayodhya, India.">
+  <meta property="og:image" content="https://mohammadfarhankhan.netlify.app/profile.jpg">
+  <meta property="og:url" content="https://mohammadfarhankhan.netlify.app/">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Mohd Farhan Khan | Web Developer &amp; BCA Student">
+  <meta name="twitter:description" content="Responsive web apps, personal projects and contact information for Mohd Farhan Khan.">
+  <meta name="twitter:image" content="https://mohammadfarhankhan.netlify.app/profile.jpg">
+  <title>Mohd Farhan Khan | Web Developer &amp; BCA Student</title>
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-
-<!-- SCROLL PROGRESS -->
-<div id="scroll-progress"></div>
-
-
-
-<!-- HEADER -->
-<header class="site-header">
-  <div class="nav-container">
-    <div class="logo" id="logo-text"></div>
-
-    <nav class="nav-links">
-      <a href="#home" class="nav-link active">Home</a>
-      <a href="#skills" class="nav-link">Skills</a>
-      <a href="#projects" class="nav-link">Projects</a>
-      <a href="#contact" class="nav-link">Contact</a>
-    </nav>
-
-    <!-- DARK MODE TOGGLE -->
-    <button id="themeToggle" aria-label="Toggle theme">🌙</button>
-  </div>
-</header>
-
-<section class="hero fade-up" id="home">
-
-  <!-- ANIMATED BACKGROUND -->
-  <div class="animated-bg">
-    <span></span>
-    <span></span>
-    <span></span>
-  </div>
-
-  <!-- HERO CONTENT -->
-  <div class="hero-content">
-<img src="profile.jpg" class="profile-img cinematic" id="parallaxPortrait">
-
-    <h2>Mohd Farhan Khan</h2>
-    <p><span id="typing"></span><span class="cursor">|</span></p>
-
-    <div class="hero-buttons">
-      <a href="#contact" class="btn neon">Hire Me</a>
-      <a href="resume.pdf" class="btn outline">Download CV</a>
+  <header class="site-header">
+    <div class="nav-container">
+      <a class="logo" href="#home" aria-label="Mohd Farhan Khan, home">Farhan Khan</a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+      <button id="themeToggle" class="theme-toggle" type="button" aria-label="Switch to light mode" aria-pressed="false">☀</button>
     </div>
-  </div>
+  </header>
 
-</section>
+  <main>
+    <section class="hero content-width" id="home" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Web Developer &amp; BCA Student</p>
+        <h1 id="hero-title">Mohd Farhan Khan</h1>
+        <p class="hero-location">Based in Ayodhya, Uttar Pradesh, India</p>
+        <p class="hero-intro">I build responsive web apps with React, Next.js and TypeScript, including search interfaces, sign-in flows and cloud deployments.</p>
+        <p class="availability">Open to remote internships and freelance web projects.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">View Projects</a>
+          <a class="button button-secondary" href="resume.pdf" download>Download CV</a>
+        </div>
+      </div>
+      <div class="hero-portrait">
+        <img src="profile.jpg" class="profile-img" alt="Portrait of Mohd Farhan Khan">
+      </div>
+    </section>
 
-<!-- SKILLS -->
-<section class="section" id="skills">
-  <h3>Skills</h3>
+    <section class="section content-width" id="projects" aria-labelledby="projects-title">
+      <div class="section-heading">
+        <p class="eyebrow">Selected work</p>
+        <h2 id="projects-title">Personal Projects</h2>
+      </div>
+      <div class="projects">
+        <article class="project-card project-featured">
+          <div class="project-topline">
+            <p class="project-type">Personal project</p>
+            <a class="demo-link" href="https://govhub-psi.vercel.app/browse" target="_blank" rel="noopener noreferrer">Explore live demo <span aria-hidden="true">↗</span></a>
+          </div>
+          <h3>GovHub</h3>
+          <p class="project-description">Built the browse and search interface for a directory of official government websites, with keyword search and categories.</p>
+          <ul class="tag-list" aria-label="GovHub technology stack">
+            <li>Next.js</li><li>TypeScript</li><li>PostgreSQL</li>
+          </ul>
+          <div class="project-links">
+            <a href="https://govhub.faynx.tech/" target="_blank" rel="noopener noreferrer">View GovHub demo <span aria-hidden="true">↗</span></a>
+            <a href="https://github.com/khanfarhan7788khan-star/govhub" target="_blank" rel="noopener noreferrer">View source code <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
 
-  <div class="skill fade-up">
-    <span>HTML</span>
-    <div class="bar">
-      <div class="progress" data-width="90%"></div>
-    </div>
-  </div>
+        <article class="project-card">
+          <p class="project-type">Personal project</p>
+          <h3>FAYNX STREAMX</h3>
+          <p class="project-description">Built movie and TV catalog browsing, title search and account flows; integrated TMDB metadata and Firebase sign-in, then deployed on Cloudflare Workers.</p>
+          <ul class="tag-list" aria-label="FAYNX STREAMX technology stack">
+            <li>Next.js</li><li>TypeScript</li><li>Firebase</li><li>TMDB</li><li>Cloudflare Workers</li>
+          </ul>
+          <div class="project-links">
+            <a href="https://faynx.me/" target="_blank" rel="noopener noreferrer">View FAYNX STREAMX <span aria-hidden="true">↗</span></a>
+            <a href="https://github.com/khanfarhan7788khan-star/faynx_streamz" target="_blank" rel="noopener noreferrer">View source code <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
 
-  <div class="skill fade-up">
-    <span>CSS</span>
-    <div class="bar">
-      <div class="progress" data-width="85%"></div>
-    </div>
-  </div>
+        <article class="project-card">
+          <p class="project-type">Personal project</p>
+          <h3>Personal Portfolio</h3>
+          <p class="project-description">This responsive site showcases my projects and contact information.</p>
+          <ul class="tag-list" aria-label="Personal Portfolio technology stack">
+            <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Netlify</li>
+          </ul>
+          <div class="project-links">
+            <a href="https://mohammadfarhankhan.netlify.app/" target="_blank" rel="noopener noreferrer">View live site <span aria-hidden="true">↗</span></a>
+            <a href="https://github.com/khanfarhan7788khan-star/portfolio" target="_blank" rel="noopener noreferrer">View source code <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
 
-  <div class="skill fade-up">
-    <span>JavaScript</span>
-    <div class="bar">
-      <div class="progress" data-width="75%"></div>
-    </div>
-  </div>
+    <section class="section content-width" id="skills" aria-labelledby="skills-title">
+      <div class="section-heading">
+        <p class="eyebrow">What I work with</p>
+        <h2 id="skills-title">Skills</h2>
+      </div>
+      <div class="skills-grid">
+        <article class="skill-group">
+          <h3>Frontend</h3>
+          <ul class="tag-list"><li>React</li><li>Next.js</li><li>TypeScript</li><li>JavaScript</li><li>HTML</li><li>CSS</li><li>Tailwind CSS</li><li>Angular</li></ul>
+        </article>
+        <article class="skill-group">
+          <h3>APIs &amp; Auth</h3>
+          <ul class="tag-list"><li>REST APIs</li><li>Firebase Authentication</li></ul>
+        </article>
+        <article class="skill-group">
+          <h3>Data</h3>
+          <ul class="tag-list"><li>PostgreSQL</li><li>SQL</li><li>Cloud Firestore</li></ul>
+        </article>
+        <article class="skill-group">
+          <h3>Tools &amp; Deployment</h3>
+          <ul class="tag-list"><li>Git</li><li>GitHub</li><li>Cloudflare Workers</li><li>Vercel</li><li>Netlify</li></ul>
+        </article>
+      </div>
+    </section>
 
-  <div class="skill fade-up">
-    <span>Responsive Design</span>
-    <div class="bar">
-      <div class="progress" data-width="80%"></div>
-    </div>
-  </div>
-</section>
+    <section class="section content-width" id="about" aria-labelledby="about-title">
+      <div class="section-heading">
+        <p class="eyebrow">A little about me</p>
+        <h2 id="about-title">About &amp; Education</h2>
+      </div>
+      <div class="about-grid">
+        <article class="about-card">
+          <h3>About me</h3>
+          <p>I’m a web developer and BCA student based in Ayodhya, Uttar Pradesh. I enjoy building clear, responsive interfaces and practical web experiences, from search and account flows to cloud deployments.</p>
+        </article>
+        <article class="about-card education-card">
+          <h3>Bachelor of Computer Applications</h3>
+          <p class="education-school">Integral University, Lucknow · In progress</p>
+          <dl class="education-details">
+            <div><dt>Specialization</dt><dd>Data Science</dd></div>
+            <div><dt>Expected graduation</dt><dd>2028</dd></div>
+            <div><dt>Relevant coursework</dt><dd>Web Development, DBMS, Java and Software Engineering</dd></div>
+          </dl>
+        </article>
+      </div>
+    </section>
 
-<!-- PROJECTS -->
-<section class="section" id="projects">
-  <h3>Projects</h3>
+    <section class="section content-width contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="section-heading">
+        <p class="eyebrow">Get in touch</p>
+        <h2 id="contact-title">Contact</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-details">
+          <p>Have a remote internship or freelance web project in mind? I’d be glad to hear from you.</p>
+          <a href="mailto:khanfarhan7788khan@gmail.com">khanfarhan7788khan@gmail.com</a>
+          <a href="https://www.linkedin.com/in/farhan-khan-6201873a4/" target="_blank" rel="noopener noreferrer">LinkedIn profile <span aria-hidden="true">↗</span></a>
+          <a href="https://github.com/khanfarhan7788khan-star" target="_blank" rel="noopener noreferrer">GitHub profile <span aria-hidden="true">↗</span></a>
+        </div>
+        <form action="https://formspree.io/f/xbjngkqr" method="POST" class="contact-form">
+          <div class="form-field">
+            <label for="contact-name">Name</label>
+            <input id="contact-name" type="text" name="name" autocomplete="name" required>
+          </div>
+          <div class="form-field">
+            <label for="contact-email">Email</label>
+            <input id="contact-email" type="email" name="email" autocomplete="email" required>
+          </div>
+          <div class="form-field">
+            <label for="contact-message">Message</label>
+            <textarea id="contact-message" name="message" rows="5" required></textarea>
+          </div>
+          <button class="button button-primary" type="submit">Send message</button>
+        </form>
+      </div>
+    </section>
+  </main>
 
-  <div class="projects">
-    <div class="card glass fade-up">Portfolio Website</div>
-    <div class="card glass fade-up">Movie Website</div>
-    <div class="card glass fade-up">School Website</div>
-  </div>
-</section>
+  <footer class="site-footer content-width">
+    <p>© 2026 Mohd Farhan Khan</p>
+    <a class="whatsapp-link" href="https://wa.me/918115988844" target="_blank" rel="noopener noreferrer" aria-label="Chat with Farhan on WhatsApp">Chat on WhatsApp <span aria-hidden="true">↗</span></a>
+  </footer>
 
-<!-- EDUCATION -->
-<section class="section">
-  <h3>Education</h3>
-
-  <div class="timeline-item fade-up">
-    <div class="timeline-icon">🎓</div>
-    <div>
-      <div class="timeline-year">2023 – Present</div>
-      <p>Integral University</p>
-    </div>
-  </div>
-</section>
-
-<!-- LANGUAGES -->
-<section class="section">
-  <h3>Languages</h3>
-  <div class="languages">
-    <div class="language glass">
-      <strong>Hindi</strong>
-      <div class="level">Native</div>
-    </div>
-    <div class="language glass">
-      <strong>English</strong>
-      <div class="level">Intermediate</div>
-    </div>
-  </div>
-</section>
-
-<!-- CONTACT -->
-<section class="section" id="contact">
-  <h3>Contact Me</h3>
-
-  <form action="https://formspree.io/f/xbjngkqr" method="POST" class="fade-up">
-    <input type="text" name="name" placeholder="Your Name" required>
-    <input type="email" name="email" placeholder="Your Email" required>
-    <textarea name="message" rows="4" placeholder="Your Message"></textarea>
-    <button class="btn neon" type="submit">Send Message</button>
-  </form>
-</section>
-
-<!-- FOOTER -->
-<footer>
-  © 2026 Mohd Farhan Khan. All Rights Reserved.
-</footer>
-
-<!-- SCROLL TO TOP -->
-<button id="scrollTop" aria-label="Scroll to top">↑</button>
-
-<!-- WHATSAPP BUTTON -->
-<a href="https://wa.me/918115988844" class="whatsapp-btn" target="_blank">
-  💬
-  <span class="tooltip">Chat on WhatsApp</span>
-</a>
-
-<script src="script.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>
